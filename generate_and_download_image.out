@@ -1,0 +1,12 @@
+📝 读取提示词: Create a modern, professional logo for HubSpot MCP server. The logo should feature:
+
+1. HubSpot branding elements - incorporate the orange/red color scheme (#ff7a59) that HubSpot is known for
+2. CRM and sales analytics symbols - include icons representing customer relationship management, such as people/contacts, deals, or sales charts
+3. Integration concept - show connectivity or data flow to represent the MCP (Model Context Protocol) server functionality
+4. Clean, minimalist design - suitable for use in developer tools and technical documentation
+5. Professional appearance - conveying reliability and enterprise-grade quality
+
+The logo should be recognizable, scalable, and work well in both light and dark themes. Include subtle elements that suggest data management, customer relationships, and business intelligence.
+🚀 第一步：提交图片生成任务...
+❌ 错误: API请求失败
+响应: {"code":401,"message":"没有权限","data":"token解析失败","success":false,"requestId":"10724ae8-ef9f-4825-aeb5-f4e0d9713c86"}

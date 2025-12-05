@@ -1,8 +1,7 @@
-[2025-12-04 17:19:50] ✅ 获取项目信息: hubspot-mcp - https://github.com/scopiousdigital/hubspot-mcp
-[2025-12-04 17:19:51] ✅ Fork项目完成: iflow-mcp/hubspot-mcp
-[2025-12-04 17:19:52] ✅ 克隆项目完成: /Users/hanyepeng/Desktop/Code库/auto-L1-13/auto-mcp-upload/data/hubspot-mcp
-[2025-12-04 17:20:15] ✅ 阅读代码: 项目类型识别为Node.js TypeScript项目，HubSpot MCP服务器，包含17个工具
-[2025-12-04 17:20:30] ✅ 修改配置文件: package.json名称已修改为@iflow-mcp/hubspot-mcp
-[2025-12-04 17:20:45] ✅ 修复问题: shebang已存在，无需修复
-[2025-12-04 17:23:15] ✅ 构建项目: npm install和构建成功，dist/index.js已生成
-[2025-12-04 17:24:55] ✅ 本地测试: MCP服务器测试成功，可以正常调用list_tools，发现17个工具
+[2025-12-05 09:56:57] ✅ 获取项目信息: hubspot-mcp from https://github.com/scopiousdigital/hubspot-mcp
+[2025-12-05 09:56:57] ✅ Fork完成: 已Fork到iflow-mcp/hubspot-mcp-1
+[2025-12-05 09:56:57] ✅ 克隆完成: 项目已克隆到本地
+[2025-12-05 09:56:57] ✅ 阅读代码: Node.js项目，已分析项目结构和工具功能
+[2025-12-05 09:56:57] ✅ 修改配置文件: package.json已正确配置，包含正确的name和bin
+[2025-12-05 09:56:57] ✅ 构建项目: npm run build执行成功
+[2025-12-05 10:03:37] ✅ 本地测试: 成功获取17个工具，测试通过
